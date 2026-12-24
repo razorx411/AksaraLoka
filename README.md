@@ -113,7 +113,7 @@ Accessible directly through a web browser without installation.
 
 ### Landing Page
 
-![Landing Page](./screenshots/landing-page.png)
+![Landing Page (Dark Mode)](./screenshots/landing-page-dark.jpg)
 
 ### Learning Module
 
